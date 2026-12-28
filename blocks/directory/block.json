@@ -1,0 +1,22 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "placebridge/directory",
+	"title": "Listings Directory",
+	"category": "widgets",
+	"icon": "grid-view",
+	"description": "A filterable grid of your listings.",
+	"keywords": [ "business", "directory", "listings" ],
+	"textdomain": "placebridge",
+	"attributes": {
+		"perPage": { "type": "integer", "default": 12 },
+		"columns": { "type": "integer", "default": 3 },
+		"location": { "type": "string", "default": "" },
+		"category": { "type": "string", "default": "" },
+		"filters": { "type": "boolean", "default": true },
+		"orderby": { "type": "string", "default": "title" }
+	},
+	"supports": { "html": false, "align": [ "wide", "full" ] },
+	"editorScript": "placebridge-blocks",
+	"style": "placebridge"
+}

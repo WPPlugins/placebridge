@@ -1,0 +1,17 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "placebridge/listing",
+	"title": "Listing Details",
+	"category": "widgets",
+	"icon": "location-alt",
+	"description": "Shows Google details (address, phone, hours, photos, reviews) for a listing.",
+	"keywords": [ "business", "place", "directory" ],
+	"textdomain": "placebridge",
+	"attributes": {
+		"listingId": { "type": "integer", "default": 0 }
+	},
+	"supports": { "html": false, "align": [ "wide", "full" ] },
+	"editorScript": "placebridge-blocks",
+	"style": "placebridge"
+}
